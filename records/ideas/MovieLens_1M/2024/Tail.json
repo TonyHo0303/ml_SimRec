@@ -1,0 +1,35 @@
+{
+  "model": "Tail",
+  "dataset": "MovieLens_1M",
+  "seed": 2024,
+  "teacher_seed": 2024,
+  "dev": {
+    "NDCG@5": 0.27310441741354113,
+    "HR@5": 0.397736143637783,
+    "NDCG@10": 0.330335660414464,
+    "HR@10": 0.5749414519906323,
+    "NDCG@20": 0.3783102698454577,
+    "HR@20": 0.7650273224043715
+  },
+  "best_epoch": 16,
+  "epochs": 22,
+  "patience": 6,
+  "min_epoch": 11,
+  "max_epoch": 24,
+  "seconds": 40.39799489080906,
+  "device": {
+    "device": "NVIDIA GeForce RTX 4090",
+    "python": "3.10.21",
+    "torch": "2.0.1+cu118",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "cuda": "11.8"
+  },
+  "sha256": {
+    "train": "57154996ade793953bb610cff1fbdbce93ea737ca1a83e2164c4badb6fb9b8d4",
+    "dev": "1bd7f59bd38cb6dad7f8de0a3da977f443d2764b6752dd1105b7c7ecce0769e9",
+    "test": "955f809e262ae09033550c62a3829fb21ed39ef81731b378c04ae6e218d42ed5"
+  },
+  "peak_MiB": 429.7939453125,
+  "aux_teacher": null
+}

@@ -1,0 +1,25 @@
+{
+  "dataset": "Grocery_and_Gourmet_Food",
+  "seed": 2024,
+  "model": "Tail",
+  "checkpoint": "experiments/ideas/Grocery_and_Gourmet_Food/2024/Tail.pt",
+  "checkpoint_sha256": "04a9aa49d21987342645a64f1810f656bcc3304cd4a019b0450f5dc67af20641",
+  "sha256": {
+    "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+    "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+    "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+  },
+  "npz_sha256": "a543d436374a35008f83d9093199498230068598d0c30a890790c93869f44ed8",
+  "device": "cpu",
+  "protocol": "test positives per user, exclude ID 0 and train+dev, ties by ascending item ID",
+  "aggregation": "user macro",
+  "users": 14681,
+  "positives": 14681,
+  "catalog": 8713,
+  "test": {
+    "Recall@10": 0.039847421837749475,
+    "NDCG@10": 0.02049396327222487,
+    "Recall@20": 0.06205299366528166,
+    "NDCG@20": 0.02606644034943242
+  }
+}

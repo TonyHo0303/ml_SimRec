@@ -1,0 +1,67 @@
+{
+  "best_epoch": 40,
+  "epochs": 50,
+  "seconds": 32.75304044038057,
+  "params": 293088,
+  "dev": {
+    "NDCG@5": 0.2806723605739111,
+    "HR@5": 0.41491022638563624,
+    "NDCG@10": 0.33592224475509513,
+    "HR@10": 0.5862607338017174,
+    "NDCG@20": 0.38348343512426286,
+    "HR@20": 0.7740046838407494
+  },
+  "test": {
+    "NDCG@5": 0.2667016228073808,
+    "HR@5": 0.3903966597077244,
+    "NDCG@10": 0.3209784829541762,
+    "HR@10": 0.5594989561586639,
+    "NDCG@20": 0.37081864074071835,
+    "HR@20": 0.7574808629088379
+  },
+  "model": "BPRMF",
+  "dataset": "MovieLens_1M",
+  "seed": 2024,
+  "device": {
+    "device": "NVIDIA GeForce RTX 4090",
+    "python": "3.10.21",
+    "torch": "2.0.1+cu118",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "cuda": "11.8"
+  },
+  "config": {
+    "dataset": "MovieLens_1M",
+    "sep": "\t",
+    "epoch": 100,
+    "check_epoch": 1,
+    "test_epoch": -1,
+    "early_stop": 10,
+    "lr": 0.001,
+    "l2": 1e-06,
+    "batch_size": 4096,
+    "eval_batch_size": 4096,
+    "optimizer": "Adam",
+    "num_workers": 0,
+    "pin_memory": 0,
+    "topk": "5,10,20",
+    "metric": "NDCG,HR",
+    "main_metric": "NDCG@10",
+    "emb_size": 32,
+    "num_neg": 1,
+    "dropout": 0,
+    "test_all": 0,
+    "buffer": 0,
+    "device": "cuda",
+    "train": 1,
+    "random_seed": 2024,
+    "n_layers": 2,
+    "adaptive": 1
+  },
+  "sha256": {
+    "train": "57154996ade793953bb610cff1fbdbce93ea737ca1a83e2164c4badb6fb9b8d4",
+    "dev": "1bd7f59bd38cb6dad7f8de0a3da977f443d2764b6752dd1105b7c7ecce0769e9",
+    "test": "955f809e262ae09033550c62a3829fb21ed39ef81731b378c04ae6e218d42ed5"
+  },
+  "peak_MiB": 107.64453125
+}

@@ -1,0 +1,25 @@
+{
+  "dataset": "MovieLens_1M",
+  "seed": 2024,
+  "model": "SimRecTeacher",
+  "checkpoint": "experiments/main/MovieLens_1M/2024/SimRecTeacher.pt",
+  "checkpoint_sha256": "6a1bb423bc4b953e453d72df782e0349bf0345a6c3f015e45230121c527e9cc7",
+  "sha256": {
+    "train": "57154996ade793953bb610cff1fbdbce93ea737ca1a83e2164c4badb6fb9b8d4",
+    "dev": "1bd7f59bd38cb6dad7f8de0a3da977f443d2764b6752dd1105b7c7ecce0769e9",
+    "test": "955f809e262ae09033550c62a3829fb21ed39ef81731b378c04ae6e218d42ed5"
+  },
+  "npz_sha256": "484f6d046f6de0d87bdfb575f9321e730b68118587dc2b3df2be392350b8f512",
+  "device": "cpu",
+  "protocol": "test positives per user, exclude ID 0 and train+dev, ties by ascending item ID",
+  "aggregation": "user macro",
+  "users": 226,
+  "positives": 2874,
+  "catalog": 3125,
+  "test": {
+    "Recall@10": 0.07669839606735929,
+    "NDCG@10": 0.08759702234978527,
+    "Recall@20": 0.10952854364944194,
+    "NDCG@20": 0.09286906285260632
+  }
+}

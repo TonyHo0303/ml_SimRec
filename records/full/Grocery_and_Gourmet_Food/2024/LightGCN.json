@@ -1,0 +1,25 @@
+{
+  "dataset": "Grocery_and_Gourmet_Food",
+  "seed": 2024,
+  "model": "LightGCN",
+  "checkpoint": "experiments/main/Grocery_and_Gourmet_Food/2024/LightGCN.pt",
+  "checkpoint_sha256": "8f8a8d9c4ddfec46df57b6da32930df6dedea295e58b712529d6982da6abc484",
+  "sha256": {
+    "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+    "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+    "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+  },
+  "npz_sha256": "e848f2b0ad98df62de52bc5f2f5f04b850569be5d839ff27a4a405df142992d3",
+  "device": "cpu",
+  "protocol": "test positives per user, exclude ID 0 and train+dev, ties by ascending item ID",
+  "aggregation": "user macro",
+  "users": 14681,
+  "positives": 14681,
+  "catalog": 8713,
+  "test": {
+    "Recall@10": 0.04250391662693277,
+    "NDCG@10": 0.020508162030939598,
+    "Recall@20": 0.06695729173762005,
+    "NDCG@20": 0.02668392348818275
+  }
+}

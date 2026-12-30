@@ -1,0 +1,31 @@
+{
+  "dataset": "MovieLens_1M",
+  "model": "SimRec",
+  "seed": 2025,
+  "dev": {
+    "NDCG@5": 0.27913567140318757,
+    "HR@5": 0.40827478532396566,
+    "NDCG@10": 0.3339374662148626,
+    "HR@10": 0.578064012490242,
+    "NDCG@20": 0.38241062757269323,
+    "HR@20": 0.7697111631537861
+  },
+  "test": {
+    "NDCG@5": 0.2460407701606712,
+    "HR@5": 0.3629088378566458,
+    "NDCG@10": 0.3020078717075898,
+    "HR@10": 0.5365344467640919,
+    "NDCG@20": 0.34993915888800364,
+    "HR@20": 0.7261656228253306
+  },
+  "calibration": null,
+  "best_epoch": 7,
+  "epochs": 13,
+  "sha256": {
+    "train": "57154996ade793953bb610cff1fbdbce93ea737ca1a83e2164c4badb6fb9b8d4",
+    "dev": "1bd7f59bd38cb6dad7f8de0a3da977f443d2764b6752dd1105b7c7ecce0769e9",
+    "test": "955f809e262ae09033550c62a3829fb21ed39ef81731b378c04ae6e218d42ed5"
+  },
+  "checkpoint_sha256": "f2ac89855ea30ef5a0d72ed30e5c84e885560be308c9cde61df401a04ba1de9f",
+  "npz_sha256": "18db05e1f0845678e3827abfbacea564d415ebe07a9f9e77dab5fec8e6de807a"
+}

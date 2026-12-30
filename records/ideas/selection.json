@@ -1,0 +1,42 @@
+{
+  "rule": "maximum mean relative dev NDCG@10 change across datasets, seed 2024",
+  "values": {
+    "SimRec": {
+      "Grocery_and_Gourmet_Food": 0.34287266051704396,
+      "MovieLens_1M": 0.33358656444638096
+    },
+    "Mix": {
+      "Grocery_and_Gourmet_Food": 0.3549925929537129,
+      "MovieLens_1M": 0.3366965148414815
+    },
+    "Recency": {
+      "Grocery_and_Gourmet_Food": 0.34659797021382194,
+      "MovieLens_1M": 0.33381142491248994
+    },
+    "Tail": {
+      "Grocery_and_Gourmet_Food": 0.34162026257978123,
+      "MovieLens_1M": 0.330335660414464
+    },
+    "Project": {
+      "Grocery_and_Gourmet_Food": 0.3427555213331544,
+      "MovieLens_1M": 0.33315838834316724
+    },
+    "Boundary": {
+      "Grocery_and_Gourmet_Food": 0.34213615211684,
+      "MovieLens_1M": 0.3336137868148489
+    },
+    "Consensus": {
+      "Grocery_and_Gourmet_Food": 0.34340338419398986,
+      "MovieLens_1M": 0.33462220033583845
+    }
+  },
+  "gains": {
+    "Mix": 0.022335485913103637,
+    "Recency": 0.005769532090009188,
+    "Tail": -0.006698985323897733,
+    "Project": -0.0008125968466197175,
+    "Boundary": -0.0010332235847723137,
+    "Consensus": 0.0023262115821396367
+  },
+  "winner": "Mix"
+}

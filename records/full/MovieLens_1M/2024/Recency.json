@@ -1,0 +1,25 @@
+{
+  "dataset": "MovieLens_1M",
+  "seed": 2024,
+  "model": "Recency",
+  "checkpoint": "experiments/ideas/MovieLens_1M/2024/Recency.pt",
+  "checkpoint_sha256": "14f12bca28acf5573cacca9a617f43c69b43d662e287df4f9112d12c4a770788",
+  "sha256": {
+    "train": "57154996ade793953bb610cff1fbdbce93ea737ca1a83e2164c4badb6fb9b8d4",
+    "dev": "1bd7f59bd38cb6dad7f8de0a3da977f443d2764b6752dd1105b7c7ecce0769e9",
+    "test": "955f809e262ae09033550c62a3829fb21ed39ef81731b378c04ae6e218d42ed5"
+  },
+  "npz_sha256": "f787c1ffc56a198a1d3189b2ed0911b30e25557b9990b1aa59d3cbc18c183855",
+  "device": "cpu",
+  "protocol": "test positives per user, exclude ID 0 and train+dev, ties by ascending item ID",
+  "aggregation": "user macro",
+  "users": 226,
+  "positives": 2874,
+  "catalog": 3125,
+  "test": {
+    "Recall@10": 0.06851560392849278,
+    "NDCG@10": 0.0805825013698813,
+    "Recall@20": 0.10350747298457093,
+    "NDCG@20": 0.08683660507387041
+  }
+}

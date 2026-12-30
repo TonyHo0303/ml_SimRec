@@ -1,0 +1,22 @@
+test_agreement_and_ablation (test_student.StudentTests)
+test_full_objective_without_adaptive_weights (test_student.StudentTests)
+test_gradients_and_shuffled_candidates (test_student.StudentTests)
+test_student_checkpoint_needs_no_teacher (test_student.StudentTests)
+test_teacher_shape_validation (test_student.StudentTests)
+Ran 5 tests in 0.035s
+OK
+loss         max absolute error = 3.8146973e-06
+users.grad   max absolute error = 3.1292439e-07
+items.grad   max absolute error = 1.937151e-07
+W.grad       max absolute error = 2.8312206e-07
+CPU preflight OK Grocery_and_Gourmet_Food BPRMF params=748672
+CPU preflight OK Grocery_and_Gourmet_Food LightGCN params=748672
+CPU preflight OK Grocery_and_Gourmet_Food SimRecTeacher params=748672
+CPU preflight OK Grocery_and_Gourmet_Food SimRec params=749696
+CPU preflight OK Grocery_and_Gourmet_Food Fixed params=749696
+CPU preflight OK MovieLens_1M BPRMF params=293088
+CPU preflight OK MovieLens_1M LightGCN params=293088
+CPU preflight OK MovieLens_1M SimRecTeacher params=293088
+CPU preflight OK MovieLens_1M SimRec params=294112
+CPU preflight OK MovieLens_1M Fixed params=294112
+PREFLIGHT_COMPLETE

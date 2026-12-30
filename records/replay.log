@@ -1,0 +1,12 @@
+Grocery_and_Gourmet_Food BPRMF rank agreement 1.0000000, max metric error 0
+Grocery_and_Gourmet_Food LightGCN rank agreement 1.0000000, max metric error 0
+Grocery_and_Gourmet_Food SimRecTeacher rank agreement 1.0000000, max metric error 0
+Grocery_and_Gourmet_Food SimRec rank agreement 1.0000000, max metric error 0
+Grocery_and_Gourmet_Food Calibrated rank agreement 1.0000000, max metric error 0
+Grocery_and_Gourmet_Food Fixed rank agreement 1.0000000, max metric error 0
+MovieLens_1M BPRMF rank agreement 1.0000000, max metric error 0
+MovieLens_1M LightGCN rank agreement 1.0000000, max metric error 0
+MovieLens_1M SimRecTeacher rank agreement 1.0000000, max metric error 0
+MovieLens_1M SimRec rank agreement 1.0000000, max metric error 0
+MovieLens_1M Calibrated rank agreement 1.0000000, max metric error 0
+MovieLens_1M Fixed rank agreement 1.0000000, max metric error 0

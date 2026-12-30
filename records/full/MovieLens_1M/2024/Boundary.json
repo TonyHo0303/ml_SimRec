@@ -1,0 +1,25 @@
+{
+  "dataset": "MovieLens_1M",
+  "seed": 2024,
+  "model": "Boundary",
+  "checkpoint": "experiments/ideas/MovieLens_1M/2024/Boundary.pt",
+  "checkpoint_sha256": "8eade9428baee67b8449d23b79dc8ab31caf703c484868e1c5fe1ad0bafae577",
+  "sha256": {
+    "train": "57154996ade793953bb610cff1fbdbce93ea737ca1a83e2164c4badb6fb9b8d4",
+    "dev": "1bd7f59bd38cb6dad7f8de0a3da977f443d2764b6752dd1105b7c7ecce0769e9",
+    "test": "955f809e262ae09033550c62a3829fb21ed39ef81731b378c04ae6e218d42ed5"
+  },
+  "npz_sha256": "8b00009fa70e06c5bdcc93d100e0638643ff2024bc718de63324d40a1862b831",
+  "device": "cpu",
+  "protocol": "test positives per user, exclude ID 0 and train+dev, ties by ascending item ID",
+  "aggregation": "user macro",
+  "users": 226,
+  "positives": 2874,
+  "catalog": 3125,
+  "test": {
+    "Recall@10": 0.06862396664395469,
+    "NDCG@10": 0.08490800778997144,
+    "Recall@20": 0.10143226255456007,
+    "NDCG@20": 0.08955494871057927
+  }
+}

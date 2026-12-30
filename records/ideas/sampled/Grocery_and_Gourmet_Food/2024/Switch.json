@@ -1,0 +1,31 @@
+{
+  "dataset": "Grocery_and_Gourmet_Food",
+  "model": "Switch",
+  "seed": 2024,
+  "dev": {
+    "NDCG@5": 0.31713803113444405,
+    "HR@5": 0.4421360942715074,
+    "NDCG@10": 0.3553226408680198,
+    "HR@10": 0.5599073632586337,
+    "NDCG@20": 0.3817700671633818,
+    "HR@20": 0.6650773108098903
+  },
+  "test": {
+    "NDCG@5": 0.25527712722021806,
+    "HR@5": 0.37197738573666644,
+    "NDCG@10": 0.29466922068630214,
+    "HR@10": 0.49288195627000886,
+    "NDCG@20": 0.3237799274904983,
+    "HR@20": 0.6083373067229753
+  },
+  "calibration": null,
+  "best_epoch": 42,
+  "epochs": 48,
+  "sha256": {
+    "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+    "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+    "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+  },
+  "checkpoint_sha256": "af5bdc6a658c3f74da5f213b8ec27ecbc8c6138d14db7c6fe4a9ae9d3906f63e",
+  "npz_sha256": "fb5a35246b98b42799d311cfcaf80776c4130347580102044b1e729e0dd2d400"
+}

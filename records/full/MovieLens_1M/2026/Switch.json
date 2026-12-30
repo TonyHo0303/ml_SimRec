@@ -1,0 +1,25 @@
+{
+  "dataset": "MovieLens_1M",
+  "seed": 2026,
+  "model": "Switch",
+  "checkpoint": "experiments/ideas/MovieLens_1M/2026/Switch.pt",
+  "checkpoint_sha256": "23858ee5331f45aeab98139abc7e14fb3b0bb5cfb61e5bdcafc7eec365d475d6",
+  "sha256": {
+    "train": "57154996ade793953bb610cff1fbdbce93ea737ca1a83e2164c4badb6fb9b8d4",
+    "dev": "1bd7f59bd38cb6dad7f8de0a3da977f443d2764b6752dd1105b7c7ecce0769e9",
+    "test": "955f809e262ae09033550c62a3829fb21ed39ef81731b378c04ae6e218d42ed5"
+  },
+  "npz_sha256": "4dd9d173516de57f82ad04e29756b8e36ceb030dbb6e01779ed80a2ec383458f",
+  "device": "cpu",
+  "protocol": "test positives per user, exclude ID 0 and train+dev, ties by ascending item ID",
+  "aggregation": "user macro",
+  "users": 226,
+  "positives": 2874,
+  "catalog": 3125,
+  "test": {
+    "Recall@10": 0.06758222892474179,
+    "NDCG@10": 0.08129461619806311,
+    "Recall@20": 0.11251819599005271,
+    "NDCG@20": 0.09204979148385527
+  }
+}

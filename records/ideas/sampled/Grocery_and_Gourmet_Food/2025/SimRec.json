@@ -1,0 +1,31 @@
+{
+  "dataset": "Grocery_and_Gourmet_Food",
+  "model": "SimRec",
+  "seed": 2025,
+  "dev": {
+    "NDCG@5": 0.3032691042826381,
+    "HR@5": 0.4240855527552619,
+    "NDCG@10": 0.34158232257359056,
+    "HR@10": 0.5419930522443975,
+    "NDCG@20": 0.36726333575655296,
+    "HR@20": 0.6438934677474286
+  },
+  "test": {
+    "NDCG@5": 0.24677875979122763,
+    "HR@5": 0.3597166405558204,
+    "NDCG@10": 0.28559455668593514,
+    "HR@10": 0.47912267556705945,
+    "NDCG@20": 0.31507168328027363,
+    "HR@20": 0.5960084462911246
+  },
+  "calibration": null,
+  "best_epoch": 24,
+  "epochs": 30,
+  "sha256": {
+    "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+    "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+    "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+  },
+  "checkpoint_sha256": "be790ec3cd0a2279cda685c0a31a53c75839b7c268b297ecd5630b1940b82f74",
+  "npz_sha256": "0b63fb371d6306105869526f36a0a3ad4613b5e2cbef970bfbbfa3531b82cc7b"
+}

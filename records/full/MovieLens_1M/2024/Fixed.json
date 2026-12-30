@@ -1,0 +1,25 @@
+{
+  "dataset": "MovieLens_1M",
+  "seed": 2024,
+  "model": "Fixed",
+  "checkpoint": "experiments/main/MovieLens_1M/2024/Fixed.pt",
+  "checkpoint_sha256": "13eb42093235486c1ba753ff3599a4e9fa46648df4908ca6886a132e441e3cc2",
+  "sha256": {
+    "train": "57154996ade793953bb610cff1fbdbce93ea737ca1a83e2164c4badb6fb9b8d4",
+    "dev": "1bd7f59bd38cb6dad7f8de0a3da977f443d2764b6752dd1105b7c7ecce0769e9",
+    "test": "955f809e262ae09033550c62a3829fb21ed39ef81731b378c04ae6e218d42ed5"
+  },
+  "npz_sha256": "58a60d1c7680e505cb4fed6480359c9dae7335f3ae0d3240dcb09d80f5b55234",
+  "device": "cpu",
+  "protocol": "test positives per user, exclude ID 0 and train+dev, ties by ascending item ID",
+  "aggregation": "user macro",
+  "users": 226,
+  "positives": 2874,
+  "catalog": 3125,
+  "test": {
+    "Recall@10": 0.06634401837170226,
+    "NDCG@10": 0.0791228413899196,
+    "Recall@20": 0.10188993759362852,
+    "NDCG@20": 0.08633823305736844
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "model": "Mix",
+  "dataset": "Grocery_and_Gourmet_Food",
+  "seed": 2024,
+  "teacher_seed": 2024,
+  "dev": {
+    "NDCG@5": 0.3166216711470837,
+    "HR@5": 0.441318711259451,
+    "NDCG@10": 0.3549925929537129,
+    "HR@10": 0.5595667870036101,
+    "NDCG@20": 0.3817622514817844,
+    "HR@20": 0.6660309243239562
+  },
+  "best_epoch": 42,
+  "epochs": 48,
+  "patience": 6,
+  "min_epoch": 11,
+  "max_epoch": 50,
+  "seconds": 48.31428516283631,
+  "device": {
+    "device": "NVIDIA GeForce RTX 4090",
+    "python": "3.10.21",
+    "torch": "2.0.1+cu118",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "cuda": "11.8"
+  },
+  "sha256": {
+    "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+    "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+    "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+  },
+  "peak_MiB": 1319.71044921875,
+  "aux_teacher": "LightGCN"
+}

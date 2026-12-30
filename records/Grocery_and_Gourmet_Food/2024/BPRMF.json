@@ -1,0 +1,67 @@
+{
+  "best_epoch": 99,
+  "epochs": 100,
+  "seconds": 14.665240347385406,
+  "params": 748672,
+  "dev": {
+    "NDCG@5": 0.2643191885947649,
+    "HR@5": 0.37224984674068523,
+    "NDCG@10": 0.2987191942544191,
+    "HR@10": 0.47803283155098425,
+    "NDCG@20": 0.3248999274857685,
+    "HR@20": 0.5819085893331517
+  },
+  "test": {
+    "NDCG@5": 0.2154536340887911,
+    "HR@5": 0.3140794223826715,
+    "NDCG@10": 0.25013989024678696,
+    "HR@10": 0.4206116749540222,
+    "NDCG@20": 0.2786230016962031,
+    "HR@20": 0.5338873373748382
+  },
+  "model": "BPRMF",
+  "dataset": "Grocery_and_Gourmet_Food",
+  "seed": 2024,
+  "device": {
+    "device": "NVIDIA GeForce RTX 4090",
+    "python": "3.10.21",
+    "torch": "2.0.1+cu118",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "cuda": "11.8"
+  },
+  "config": {
+    "dataset": "Grocery_and_Gourmet_Food",
+    "sep": "\t",
+    "epoch": 100,
+    "check_epoch": 1,
+    "test_epoch": -1,
+    "early_stop": 10,
+    "lr": 0.001,
+    "l2": 1e-06,
+    "batch_size": 4096,
+    "eval_batch_size": 4096,
+    "optimizer": "Adam",
+    "num_workers": 0,
+    "pin_memory": 0,
+    "topk": "5,10,20",
+    "metric": "NDCG,HR",
+    "main_metric": "NDCG@10",
+    "emb_size": 32,
+    "num_neg": 1,
+    "dropout": 0,
+    "test_all": 0,
+    "buffer": 0,
+    "device": "cuda",
+    "train": 1,
+    "random_seed": 2024,
+    "n_layers": 2,
+    "adaptive": 1
+  },
+  "sha256": {
+    "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+    "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+    "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+  },
+  "peak_MiB": 525.162109375
+}

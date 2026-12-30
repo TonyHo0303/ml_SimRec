@@ -1,0 +1,25 @@
+{
+  "dataset": "MovieLens_1M",
+  "seed": 2024,
+  "model": "BPRMF",
+  "checkpoint": "experiments/main/MovieLens_1M/2024/BPRMF.pt",
+  "checkpoint_sha256": "7bea2b27025a4cea85573b898d2ae5cb2f51073a633ea523ebbaf087cda6d1f9",
+  "sha256": {
+    "train": "57154996ade793953bb610cff1fbdbce93ea737ca1a83e2164c4badb6fb9b8d4",
+    "dev": "1bd7f59bd38cb6dad7f8de0a3da977f443d2764b6752dd1105b7c7ecce0769e9",
+    "test": "955f809e262ae09033550c62a3829fb21ed39ef81731b378c04ae6e218d42ed5"
+  },
+  "npz_sha256": "1e472c34542682952ff810510620adf5d302edb80d27e249a1eade2961bea6b5",
+  "device": "cpu",
+  "protocol": "test positives per user, exclude ID 0 and train+dev, ties by ascending item ID",
+  "aggregation": "user macro",
+  "users": 226,
+  "positives": 2874,
+  "catalog": 3125,
+  "test": {
+    "Recall@10": 0.07008119048016394,
+    "NDCG@10": 0.08793295959332259,
+    "Recall@20": 0.11286650589764723,
+    "NDCG@20": 0.09581106197134791
+  }
+}

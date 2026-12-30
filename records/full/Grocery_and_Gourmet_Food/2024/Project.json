@@ -1,0 +1,25 @@
+{
+  "dataset": "Grocery_and_Gourmet_Food",
+  "seed": 2024,
+  "model": "Project",
+  "checkpoint": "experiments/ideas/Grocery_and_Gourmet_Food/2024/Project.pt",
+  "checkpoint_sha256": "ba31177bd3400eff342804123dd573cd8a2ce92bb15b1affffe8fb0b8d600923",
+  "sha256": {
+    "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+    "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+    "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+  },
+  "npz_sha256": "60bbc0851cec3ce2d6fb8d37a9763bfe50335cd4fac8b7b4069afe9848b9b961",
+  "device": "cpu",
+  "protocol": "test positives per user, exclude ID 0 and train+dev, ties by ascending item ID",
+  "aggregation": "user macro",
+  "users": 14681,
+  "positives": 14681,
+  "catalog": 8713,
+  "test": {
+    "Recall@10": 0.04025611334377767,
+    "NDCG@10": 0.020964551242387466,
+    "Recall@20": 0.06321095293236155,
+    "NDCG@20": 0.02672359802161018
+  }
+}

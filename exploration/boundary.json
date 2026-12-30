@@ -1,0 +1,64 @@
+{
+  "Grocery_and_Gourmet_Food": {
+    "teacher_supported": {
+      "pairs": 1197,
+      "queries": 680,
+      "users": 680,
+      "teacher_correct": 678,
+      "teacher_accuracy": 0.5664160401002506
+    },
+    "teacher_opposed": {
+      "pairs": 1086,
+      "queries": 622,
+      "users": 622,
+      "teacher_correct": 474,
+      "teacher_accuracy": 0.43646408839779005
+    },
+    "queries": 14681,
+    "teacher_only": 398,
+    "student_only": 406,
+    "both_hit": 7521,
+    "both_miss": 6356,
+    "all_pairs": {
+      "reversed": 5303298,
+      "pairs": 72662746,
+      "rate": 0.07298510298523538
+    },
+    "cross_6_10_vs_11_15": {
+      "reversed": 71360,
+      "pairs": 366941,
+      "rate": 0.1944726808942037
+    }
+  },
+  "MovieLens_1M": {
+    "teacher_supported": {
+      "pairs": 207,
+      "queries": 129,
+      "users": 67,
+      "teacher_correct": 109,
+      "teacher_accuracy": 0.5265700483091788
+    },
+    "teacher_opposed": {
+      "pairs": 76,
+      "queries": 63,
+      "users": 40,
+      "teacher_correct": 20,
+      "teacher_accuracy": 0.2631578947368421
+    },
+    "queries": 2562,
+    "teacher_only": 51,
+    "student_only": 67,
+    "both_hit": 1421,
+    "both_miss": 1023,
+    "all_pairs": {
+      "reversed": 262864,
+      "pairs": 12681900,
+      "rate": 0.02072749351437876
+    },
+    "cross_6_10_vs_11_15": {
+      "reversed": 4985,
+      "pairs": 64050,
+      "rate": 0.07782982045277127
+    }
+  }
+}

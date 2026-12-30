@@ -1,0 +1,384 @@
+{
+  "seed": 2024,
+  "selected": "Mix",
+  "datasets": {
+    "Grocery_and_Gourmet_Food": {
+      "sha256": {
+        "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+        "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+        "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+      },
+      "users": 14681,
+      "targets": 14681,
+      "catalog": 8713,
+      "median_frequency": 7.0,
+      "tail": {
+        "SimRec": {
+          "cold": {
+            "targets": 170,
+            "hits": 0,
+            "recall20": 0.0,
+            "catalog_items": 26,
+            "recommended_items": 1,
+            "coverage20": 0.038461538461538464,
+            "slots": 1,
+            "slot_share": 3.405762550234998e-06
+          },
+          "low": {
+            "targets": 4962,
+            "hits": 18,
+            "recall20": 0.0036275695284159614,
+            "catalog_items": 5006,
+            "recommended_items": 733,
+            "coverage20": 0.14642429085097883,
+            "slots": 3722,
+            "slot_share": 0.012676248211974661
+          },
+          "high": {
+            "targets": 9549,
+            "hits": 906,
+            "recall20": 0.09487904492617028,
+            "catalog_items": 3681,
+            "recommended_items": 1952,
+            "coverage20": 0.5302906818799239,
+            "slots": 289897,
+            "slot_share": 0.9873203460254751
+          },
+          "all": {
+            "targets": 14681,
+            "hits": 924,
+            "recall20": 0.06293849192834275,
+            "catalog_items": 8713,
+            "recommended_items": 2686,
+            "coverage20": 0.3082749913921726,
+            "slots": 293620,
+            "slot_share": 1.0
+          }
+        },
+        "Tail": {
+          "cold": {
+            "targets": 170,
+            "hits": 0,
+            "recall20": 0.0,
+            "catalog_items": 26,
+            "recommended_items": 0,
+            "coverage20": 0.0,
+            "slots": 0,
+            "slot_share": 0.0
+          },
+          "low": {
+            "targets": 4962,
+            "hits": 16,
+            "recall20": 0.0032245062474808546,
+            "catalog_items": 5006,
+            "recommended_items": 662,
+            "coverage20": 0.13224131042748702,
+            "slots": 4186,
+            "slot_share": 0.0142565220352837
+          },
+          "high": {
+            "targets": 9549,
+            "hits": 895,
+            "recall20": 0.0937270918420777,
+            "catalog_items": 3681,
+            "recommended_items": 1968,
+            "coverage20": 0.534637326813366,
+            "slots": 289434,
+            "slot_share": 0.9857434779647163
+          },
+          "all": {
+            "targets": 14681,
+            "hits": 911,
+            "recall20": 0.06205299366528166,
+            "catalog_items": 8713,
+            "recommended_items": 2630,
+            "coverage20": 0.3018478136118444,
+            "slots": 293620,
+            "slot_share": 1.0
+          }
+        }
+      },
+      "sampled": {
+        "Boundary": {
+          "groups": {
+            "teacher_only": {
+              "n": 399,
+              "hits": 284,
+              "misses": 115,
+              "hit_rate": 0.7117794486215538,
+              "miss_rate": 0.2882205513784461,
+              "delta_ndcg10_contribution": 0.006731141011164169
+            },
+            "student_only": {
+              "n": 396,
+              "hits": 112,
+              "misses": 284,
+              "hit_rate": 0.2828282828282828,
+              "miss_rate": 0.7171717171717171,
+              "delta_ndcg10_contribution": -0.0068042597252984905
+            },
+            "both": {
+              "n": 6652,
+              "hits": 6580,
+              "misses": 72,
+              "hit_rate": 0.9891761876127481,
+              "miss_rate": 0.010823812387251955,
+              "delta_ndcg10_contribution": -0.0013241513549863643
+            },
+            "neither": {
+              "n": 7234,
+              "hits": 96,
+              "misses": 7138,
+              "hit_rate": 0.013270666298037047,
+              "miss_rate": 0.9867293337019629,
+              "delta_ndcg10_contribution": 0.002004701803808172
+            }
+          },
+          "n": 14681,
+          "student_hits": 7048,
+          "teacher_hits": 7051,
+          "variant_hits": 7072,
+          "gains": 380,
+          "losses": 356,
+          "net": 24,
+          "delta_hr10": 0.001634766024112777,
+          "delta_ndcg10": 0.0006074317346874862
+        },
+        "Consensus": {
+          "groups": {
+            "teacher_only": {
+              "n": 399,
+              "hits": 245,
+              "misses": 154,
+              "hit_rate": 0.6140350877192983,
+              "miss_rate": 0.38596491228070173,
+              "delta_ndcg10_contribution": 0.005811574764138378
+            },
+            "student_only": {
+              "n": 396,
+              "hits": 148,
+              "misses": 248,
+              "hit_rate": 0.37373737373737376,
+              "miss_rate": 0.6262626262626263,
+              "delta_ndcg10_contribution": -0.0058882650225816
+            },
+            "both": {
+              "n": 6652,
+              "hits": 6531,
+              "misses": 121,
+              "hit_rate": 0.9818099819603127,
+              "miss_rate": 0.01819001803968731,
+              "delta_ndcg10_contribution": -0.0017743141368120395
+            },
+            "neither": {
+              "n": 7234,
+              "hits": 117,
+              "misses": 7117,
+              "hit_rate": 0.01617362455073265,
+              "miss_rate": 0.9838263754492673,
+              "delta_ndcg10_contribution": 0.0024452581648946093
+            }
+          },
+          "n": 14681,
+          "student_hits": 7048,
+          "teacher_hits": 7051,
+          "variant_hits": 7041,
+          "gains": 362,
+          "losses": 369,
+          "net": -7,
+          "delta_hr10": -0.0004768067570328771,
+          "delta_ndcg10": 0.0005942537696393473
+        }
+      }
+    },
+    "MovieLens_1M": {
+      "sha256": {
+        "train": "57154996ade793953bb610cff1fbdbce93ea737ca1a83e2164c4badb6fb9b8d4",
+        "dev": "1bd7f59bd38cb6dad7f8de0a3da977f443d2764b6752dd1105b7c7ecce0769e9",
+        "test": "955f809e262ae09033550c62a3829fb21ed39ef81731b378c04ae6e218d42ed5"
+      },
+      "users": 226,
+      "targets": 2874,
+      "catalog": 3125,
+      "median_frequency": 66.0,
+      "tail": {
+        "SimRec": {
+          "cold": {
+            "targets": 0,
+            "hits": 0,
+            "recall20": null,
+            "catalog_items": 0,
+            "recommended_items": 0,
+            "coverage20": null,
+            "slots": 0,
+            "slot_share": 0.0
+          },
+          "low": {
+            "targets": 262,
+            "hits": 0,
+            "recall20": 0.0,
+            "catalog_items": 1563,
+            "recommended_items": 0,
+            "coverage20": 0.0,
+            "slots": 0,
+            "slot_share": 0.0
+          },
+          "high": {
+            "targets": 2612,
+            "hits": 240,
+            "recall20": 0.09188361408882083,
+            "catalog_items": 1562,
+            "recommended_items": 557,
+            "coverage20": 0.3565941101152369,
+            "slots": 4520,
+            "slot_share": 1.0
+          },
+          "all": {
+            "targets": 2874,
+            "hits": 240,
+            "recall20": 0.08350730688935282,
+            "catalog_items": 3125,
+            "recommended_items": 557,
+            "coverage20": 0.17824,
+            "slots": 4520,
+            "slot_share": 1.0
+          }
+        },
+        "Tail": {
+          "cold": {
+            "targets": 0,
+            "hits": 0,
+            "recall20": null,
+            "catalog_items": 0,
+            "recommended_items": 0,
+            "coverage20": null,
+            "slots": 0,
+            "slot_share": 0.0
+          },
+          "low": {
+            "targets": 262,
+            "hits": 0,
+            "recall20": 0.0,
+            "catalog_items": 1563,
+            "recommended_items": 0,
+            "coverage20": 0.0,
+            "slots": 0,
+            "slot_share": 0.0
+          },
+          "high": {
+            "targets": 2612,
+            "hits": 240,
+            "recall20": 0.09188361408882083,
+            "catalog_items": 1562,
+            "recommended_items": 591,
+            "coverage20": 0.37836107554417414,
+            "slots": 4520,
+            "slot_share": 1.0
+          },
+          "all": {
+            "targets": 2874,
+            "hits": 240,
+            "recall20": 0.08350730688935282,
+            "catalog_items": 3125,
+            "recommended_items": 591,
+            "coverage20": 0.18912,
+            "slots": 4520,
+            "slot_share": 1.0
+          }
+        }
+      },
+      "sampled": {
+        "Boundary": {
+          "groups": {
+            "teacher_only": {
+              "n": 85,
+              "hits": 65,
+              "misses": 20,
+              "hit_rate": 0.7647058823529411,
+              "miss_rate": 0.23529411764705882,
+              "delta_ndcg10_contribution": 0.006924458191263966
+            },
+            "student_only": {
+              "n": 49,
+              "hits": 13,
+              "misses": 36,
+              "hit_rate": 0.2653061224489796,
+              "miss_rate": 0.7346938775510204,
+              "delta_ndcg10_contribution": -0.0038184933333727336
+            },
+            "both": {
+              "n": 1464,
+              "hits": 1456,
+              "misses": 8,
+              "hit_rate": 0.994535519125683,
+              "miss_rate": 0.00546448087431694,
+              "delta_ndcg10_contribution": 0.003355110060700724
+            },
+            "neither": {
+              "n": 1276,
+              "hits": 13,
+              "misses": 1263,
+              "hit_rate": 0.01018808777429467,
+              "miss_rate": 0.9898119122257053,
+              "delta_ndcg10_contribution": 0.0013446091884669828
+            }
+          },
+          "n": 2874,
+          "student_hits": 1513,
+          "teacher_hits": 1549,
+          "variant_hits": 1547,
+          "gains": 78,
+          "losses": 44,
+          "net": 34,
+          "delta_hr10": 0.011830201809324925,
+          "delta_ndcg10": 0.007805684107058938
+        },
+        "Consensus": {
+          "groups": {
+            "teacher_only": {
+              "n": 85,
+              "hits": 64,
+              "misses": 21,
+              "hit_rate": 0.7529411764705882,
+              "miss_rate": 0.24705882352941178,
+              "delta_ndcg10_contribution": 0.00675302551910301
+            },
+            "student_only": {
+              "n": 49,
+              "hits": 13,
+              "misses": 36,
+              "hit_rate": 0.2653061224489796,
+              "miss_rate": 0.7346938775510204,
+              "delta_ndcg10_contribution": -0.0037897411667654327
+            },
+            "both": {
+              "n": 1464,
+              "hits": 1453,
+              "misses": 11,
+              "hit_rate": 0.9924863387978142,
+              "miss_rate": 0.007513661202185792,
+              "delta_ndcg10_contribution": 0.0026753549869159396
+            },
+            "neither": {
+              "n": 1276,
+              "hits": 20,
+              "misses": 1256,
+              "hit_rate": 0.01567398119122257,
+              "miss_rate": 0.9843260188087775,
+              "delta_ndcg10_contribution": 0.002061153827389563
+            }
+          },
+          "n": 2874,
+          "student_hits": 1513,
+          "teacher_hits": 1549,
+          "variant_hits": 1550,
+          "gains": 84,
+          "losses": 47,
+          "net": 37,
+          "delta_hr10": 0.012874043145441827,
+          "delta_ndcg10": 0.00769979316664308
+        }
+      }
+    }
+  }
+}

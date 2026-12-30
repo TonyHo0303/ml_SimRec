@@ -1,0 +1,252 @@
+{
+  "Grocery_and_Gourmet_Food": {
+    "sha256": {
+      "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+      "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+      "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+    },
+    "users": 14681,
+    "items": 8713,
+    "rows": 151254,
+    "duplicate_pairs": 0,
+    "cold_items": 26,
+    "train_density": 0.0009529099248783297,
+    "boundaries": {
+      "train_dev": {
+        "shared_users": 14681,
+        "reversed_users": 0,
+        "tied_users": 5154,
+        "global_gap_seconds": -256780800
+      },
+      "dev_test": {
+        "shared_users": 14681,
+        "reversed_users": 0,
+        "tied_users": 4839,
+        "global_gap_seconds": -256867200
+      },
+      "train_test": {
+        "shared_users": 14681,
+        "reversed_users": 0,
+        "tied_users": 2503,
+        "global_gap_seconds": -256780800
+      }
+    },
+    "train": {
+      "rows": 121892,
+      "users": 14681,
+      "items": 8687,
+      "duplicate_pairs": 0,
+      "start": "2000-08-09 08:00:00+08:00",
+      "end": "2014-07-22 08:00:00+08:00",
+      "sorted_by_time": true,
+      "rows_per_user": {
+        "mean": 8.302704175464887,
+        "median": 5.0,
+        "min": 3,
+        "max": 202
+      },
+      "top10_user_rows": 1531
+    },
+    "dev": {
+      "rows": 14681,
+      "users": 14681,
+      "items": 5443,
+      "duplicate_pairs": 0,
+      "start": "2006-06-02 08:00:00+08:00",
+      "end": "2014-07-23 08:00:00+08:00",
+      "sorted_by_time": true,
+      "rows_per_user": {
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1,
+        "max": 1
+      },
+      "top10_user_rows": 10,
+      "unseen_user_rows": 0,
+      "cold_target_items": 24,
+      "cold_target_rows": 54,
+      "cold_negative_rows": 3690,
+      "cold_negative_slots": 4267,
+      "negatives_per_row": 99,
+      "distinct_negatives_per_row_mean": 98.44336216878959,
+      "duplicate_negative_rows": 6336,
+      "extra_duplicate_slots": 8172,
+      "negative_conflict_rows": 0,
+      "popularity": {
+        "HR@5": 0.24296710033376473,
+        "NDCG@5": 0.158372680997824,
+        "HR@10": 0.38335263265445135,
+        "NDCG@10": 0.2034468316189532,
+        "HR@20": 0.5347728356378993,
+        "NDCG@20": 0.24178396607825844
+      },
+      "popularity_tie_rows": 8333,
+      "popularity_macro_ndcg10": 0.20344683161895316,
+      "popularity_cold_ndcg10": 0.0,
+      "popularity_warm_ndcg10": 0.20419791720775637
+    },
+    "test": {
+      "rows": 14681,
+      "users": 14681,
+      "items": 5230,
+      "duplicate_pairs": 0,
+      "start": "2006-06-02 08:00:00+08:00",
+      "end": "2014-07-23 08:00:00+08:00",
+      "sorted_by_time": true,
+      "rows_per_user": {
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1,
+        "max": 1
+      },
+      "top10_user_rows": 10,
+      "unseen_user_rows": 0,
+      "cold_target_items": 26,
+      "cold_target_rows": 170,
+      "cold_negative_rows": 3780,
+      "cold_negative_slots": 4350,
+      "negatives_per_row": 99,
+      "distinct_negatives_per_row_mean": 98.44336216878959,
+      "duplicate_negative_rows": 6363,
+      "extra_duplicate_slots": 8172,
+      "negative_conflict_rows": 0,
+      "popularity": {
+        "HR@5": 0.20305156324501056,
+        "NDCG@5": 0.12814107504908415,
+        "HR@10": 0.32995027586676656,
+        "NDCG@10": 0.16890354855642492,
+        "HR@20": 0.4783734078060078,
+        "NDCG@20": 0.20643543978993864
+      },
+      "popularity_tie_rows": 9033,
+      "popularity_macro_ndcg10": 0.16890354855642492,
+      "popularity_cold_ndcg10": 0.0,
+      "popularity_warm_ndcg10": 0.17088229593803833
+    }
+  },
+  "MovieLens_1M": {
+    "sha256": {
+      "train": "57154996ade793953bb610cff1fbdbce93ea737ca1a83e2164c4badb6fb9b8d4",
+      "dev": "1bd7f59bd38cb6dad7f8de0a3da977f443d2764b6752dd1105b7c7ecce0769e9",
+      "test": "955f809e262ae09033550c62a3829fb21ed39ef81731b378c04ae6e218d42ed5"
+    },
+    "users": 6032,
+    "items": 3125,
+    "rows": 574197,
+    "duplicate_pairs": 0,
+    "cold_items": 0,
+    "train_density": 0.030172997347480107,
+    "boundaries": {
+      "train_dev": {
+        "shared_users": 214,
+        "reversed_users": 0,
+        "tied_users": 0,
+        "global_gap_seconds": 47672
+      },
+      "dev_test": {
+        "shared_users": 116,
+        "reversed_users": 0,
+        "tied_users": 0,
+        "global_gap_seconds": 12891
+      },
+      "train_test": {
+        "shared_users": 226,
+        "reversed_users": 0,
+        "tied_users": 0,
+        "global_gap_seconds": 9032814
+      }
+    },
+    "train": {
+      "rows": 568761,
+      "users": 6032,
+      "items": 3125,
+      "duplicate_pairs": 0,
+      "start": "2000-04-26 07:05:32+08:00",
+      "end": "2002-08-05 12:59:01+08:00",
+      "sorted_by_time": true,
+      "rows_per_user": {
+        "mean": 94.29061671087533,
+        "median": 57.0,
+        "min": 1,
+        "max": 1397
+      },
+      "top10_user_rows": 9337
+    },
+    "dev": {
+      "rows": 2562,
+      "users": 214,
+      "items": 1198,
+      "duplicate_pairs": 0,
+      "start": "2002-08-06 02:13:33+08:00",
+      "end": "2002-11-17 22:31:04+08:00",
+      "sorted_by_time": true,
+      "rows_per_user": {
+        "mean": 11.97196261682243,
+        "median": 4.0,
+        "min": 1,
+        "max": 250
+      },
+      "top10_user_rows": 861,
+      "unseen_user_rows": 0,
+      "cold_target_items": 0,
+      "cold_target_rows": 0,
+      "cold_negative_rows": 0,
+      "cold_negative_slots": 0,
+      "negatives_per_row": 99,
+      "distinct_negatives_per_row_mean": 99.0,
+      "duplicate_negative_rows": 0,
+      "extra_duplicate_slots": 0,
+      "negative_conflict_rows": 0,
+      "popularity": {
+        "HR@5": 0.33801717408274784,
+        "NDCG@5": 0.2282596989884775,
+        "HR@10": 0.5163934426229508,
+        "NDCG@10": 0.2856833439752558,
+        "HR@20": 0.6998438719750195,
+        "NDCG@20": 0.3320121539608978
+      },
+      "popularity_tie_rows": 255,
+      "popularity_macro_ndcg10": 0.25314949407755044,
+      "popularity_cold_ndcg10": null,
+      "popularity_warm_ndcg10": 0.2856833439752558
+    },
+    "test": {
+      "rows": 2874,
+      "users": 226,
+      "items": 1260,
+      "duplicate_pairs": 0,
+      "start": "2002-11-18 02:05:55+08:00",
+      "end": "2003-03-01 01:49:50+08:00",
+      "sorted_by_time": true,
+      "rows_per_user": {
+        "mean": 12.716814159292035,
+        "median": 5.0,
+        "min": 1,
+        "max": 220
+      },
+      "top10_user_rows": 1012,
+      "unseen_user_rows": 0,
+      "cold_target_items": 0,
+      "cold_target_rows": 0,
+      "cold_negative_rows": 0,
+      "cold_negative_slots": 0,
+      "negatives_per_row": 99,
+      "distinct_negatives_per_row_mean": 99.0,
+      "duplicate_negative_rows": 0,
+      "extra_duplicate_slots": 0,
+      "negative_conflict_rows": 0,
+      "popularity": {
+        "HR@5": 0.33159359777313846,
+        "NDCG@5": 0.22695967847609844,
+        "HR@10": 0.5024356297842728,
+        "NDCG@10": 0.2820299340907209,
+        "HR@20": 0.6927627000695894,
+        "NDCG@20": 0.329827618214268
+      },
+      "popularity_tie_rows": 282,
+      "popularity_macro_ndcg10": 0.26922190195991214,
+      "popularity_cold_ndcg10": null,
+      "popularity_warm_ndcg10": 0.2820299340907209
+    }
+  }
+}

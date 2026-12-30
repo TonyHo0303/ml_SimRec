@@ -1,0 +1,21 @@
+# Local data, external repositories, generated checkpoints and caches
+/ReChorus/data/
+/ReChorus/model/
+/ReChorus/log/
+/references/
+/experiments/*
+!/experiments/benchmark/
+/.mplcache/
+/.venv/
+__pycache__/
+*.py[cod]
+*.log
+!/records/preflight.log
+!/records/replay.log
+*.zip
+*.pt
+*.pth
+*.npz
+*.pkl
+.env
+.DS_Store

@@ -1,0 +1,7 @@
+# Python 3.10.21, install torch 2.0.1+cu118 separately for CUDA 11.8.
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.15.3
+tqdm==4.70.0
+PyYAML==6.0.3
+matplotlib==3.10.9
