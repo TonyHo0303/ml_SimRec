@@ -12,3 +12,4 @@
 - [论文公式与作者实现核对](原文核对.md)
 - [数据划分与候选集核查](数据核查.md)
 - [运行环境、源代码与复现步骤](../README.md)
+- [36 组最佳权重与 Mix 快速复核包](https://github.com/TonyHo0303/ml_SimRec/releases/tag/weights-v1)

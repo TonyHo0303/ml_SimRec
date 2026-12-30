@@ -8,6 +8,31 @@
 
 优先阅读 [扩展版报告](report/SimRec课程报告_扩展版.md) 和 [扩展实验表](report/扩展结果.csv)。[初次复现报告](report/SimRec课程报告.md) 记录第一阶段，显示图片时请保持目录结构。[结果表](report/results.csv) 保留完整小数，含两个数据集、各五次训练和一次无需重训的残差校准。初次复现使用种子 2024，扩展版中原版学生、Mix 和 Switch 还使用种子 2025、2026 复核。
 
+## 下载权重并复核结果
+
+[GitHub Releases](https://github.com/TonyHo0303/ml_SimRec/releases/tag/weights-v1) 提供两个可选的权重包。下载其中一个到项目根目录，无需解压。代码 ZIP 内不含权重。
+
+| 下载 | 内容 |
+| --- | --- |
+| [SimRec-Mix-2024.zip](https://github.com/TonyHo0303/ml_SimRec/releases/download/weights-v1/SimRec-Mix-2024.zip) · 3.9 MB | 两个数据集上种子 2024 的 Mix 学生，适合快速验证 |
+| [SimRec-all-36.zip](https://github.com/TonyHo0303/ml_SimRec/releases/download/weights-v1/SimRec-all-36.zip) · 69.6 MB | [扩展结果表](report/扩展结果.csv) 对应的全部 36 个最佳检查点，包含上面两份权重 |
+
+在 Python 3.10 环境中安装 PyTorch 和本项目依赖，按原实验的编号映射准备数据。下面的评测只用 CPU，无需训练或启动 tmux。
+
+```bash
+python -m pip install torch==2.0.1 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements.txt
+python prepare_grocery.py
+python prepare_movielens.py
+python replay_weights.py SimRec-Mix-2024.zip --full
+```
+
+下载完整包时将最后一行换为 `python replay_weights.py SimRec-all-36.zip --full`。省略 `--full` 可以只复核采样指标。以种子 2024 的 Mix 为例，Grocery 和 MovieLens-1M 的采样 NDCG@10 应分别约为 0.29497 和 0.31157，全库 NDCG@20 应分别约为 0.02596 和 0.09123。
+
+[复核脚本](replay_weights.py) 按各模型的[评测记录](records/full/MovieLens_1M/2024/Mix.json)校验数据与每份权重的 SHA-256，严格加载模型并与报告逐项核对，允许的绝对误差为 0.0005。已准备数据时可用 `--data-dir` 指定两个数据集目录的上一级。另附[压缩包校验值](https://github.com/TonyHo0303/ml_SimRec/releases/download/weights-v1/SHA256SUMS)。
+
+压缩包保留 `experiments/main` 和 `experiments/ideas` 两种路径。每个 `.pt` 仅保存验证集选定轮次的模型参数。Mix 等变体均用原版 SimRec 学生加载，无需教师缓存。图模型需要从相同划分重建训练图。包中没有优化器状态、原始数据或用户级预测。下文的 `verify_checkpoints.py` 用于从头训练后对照本地预测文件。
+
 ## 文件导航
 
 | 文件 | 用途 |
